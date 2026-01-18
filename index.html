@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mogili | Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav>
+  <span class="menu-btn" onclick="toggleMenu()">☰</span>
+
+  <ul id="menu">
+    <li><a href="#about">About</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+
+  <!-- Animated Dark Mode Switch -->
+  <label class="switch">
+    <input type="checkbox" id="themeToggle">
+    <span class="slider"></span>
+  </label>
+</nav>
+
+<!-- HEADER -->
+<header>
+  <img src="profile.jpeg" alt="Profile Photo" class="profile-pic">
+  <h1 id="typing"></h1>
+ <a href="./Mogili-Resume.pdf"
+   download="Mogili-Resume.pdf"
+   class="resume-btn">
+  📄 Download Resume
+</a>
+
+
+  <p>MEAN Stack Developer | Fresher</p>
+  <p>Kakinada, India • Open to Remote</p>
+</header>
+
+<!-- ABOUT -->
+<section id="about">
+  <h2>About Me</h2>
+  <p>
+    I am a passionate MEAN Stack Developer fresher who enjoys building
+    responsive, interactive web applications using modern technologies.
+  </p>
+</section>
+
+<!-- SKILLS -->
+<section>
+  <h2>Skills</h2>
+  <ul class="skills">
+    <li>Angular</li>
+    <li>Node.js</li>
+    <li>Express.js</li>
+    <li>MongoDB</li>
+    <li>JavaScript</li>
+    <li>HTML & CSS</li>
+  </ul>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+  <h2>Projects</h2>
+
+  <div class="filters">
+    <button onclick="filterProjects('all')">All</button>
+    <button onclick="filterProjects('frontend')">Frontend</button>
+    <button onclick="filterProjects('fullstack')">Full Stack</button>
+  </div>
+
+  <div class="card project frontend">
+    <h3>Personal Portfolio Website</h3>
+    <p>Responsive portfolio with modern UI and animations.</p>
+  </div>
+
+  <div class="card project fullstack">
+    <h3>College Management System</h3>
+    <p>Student, faculty, and academic management system.</p>
+  </div>
+
+  <div class="card project fullstack">
+    <h3>E-Commerce Website</h3>
+    <p>Product listing, cart, authentication, and order management.</p>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <h2>Contact Me</h2>
+
+  <form id="contactForm">
+    <input type="text" id="nameInput" placeholder="Your Name">
+    <input type="email" id="emailInput" placeholder="Your Email">
+    <textarea id="messageInput" placeholder="Your Message"></textarea>
+    <button type="submit">Send Message</button>
+    <p id="error"></p>
+  </form>
+
+  <p class="links">
+    📧 <a href="mailto:veerendrakumarmogili@gmail.com">Email</a> |
+    🧑‍💻 <a href="https://github.com/Veerendra159" target="_blank">GitHub</a> |
+    💼 <a href="https://www.linkedin.com/in/mogili-veerendra-kumar-73b010321" target="_blank">LinkedIn</a>
+  </p>
+</section>
+
+<footer>
+  <p></p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
